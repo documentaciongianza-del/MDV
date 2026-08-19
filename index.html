@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDV | Finanzas personales y contabilidad</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap');
+:root{--morado:#3d176f;--morado-claro:#78479d;--rosa:#df6095;--rosa-claro:#f8dce9;--crema:#fff9fc;--texto:#321b43}
+*{box-sizing:border-box}
+body{margin:0;font-family:'DM Sans',sans-serif;background:var(--crema);color:var(--texto);line-height:1.7}
+nav{position:relative;z-index:2;background:#fff;display:flex;justify-content:center;align-items:center;min-height:220px;padding:20px 8%;border-bottom:1px solid var(--rosa-claro);box-shadow:0 12px 35px rgba(61,23,111,.08)}
+.logo{display:block;width:min(480px,82vw);height:auto;mix-blend-mode:multiply}
+.hero{position:relative;overflow:hidden;padding:105px 8% 115px;background:linear-gradient(135deg,var(--morado) 0%,var(--morado-claro) 55%,var(--rosa) 100%);color:#fff;text-align:left}
+.hero::before,.hero::after{content:'';position:absolute;border-radius:50%;background:rgba(255,255,255,.1)}
+.hero::before{width:360px;height:360px;right:-90px;top:-170px}
+.hero::after{width:190px;height:190px;right:18%;bottom:-120px}
+.hero h1{position:relative;max-width:780px;font-family:'Playfair Display',serif;font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.02;margin:0 0 24px;letter-spacing:-.03em}
+.hero p{position:relative;max-width:680px;margin:0;font-size:1.12rem}
+.btn{position:relative;display:inline-block;margin-top:32px;padding:14px 30px;background:#fff;color:var(--morado);border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 12px 28px rgba(50,27,67,.18);transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(50,27,67,.24)}
+.btn:focus-visible{outline:3px solid var(--rosa-claro);outline-offset:4px}
+section{padding:85px 8%}
+section>h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.6rem);color:var(--morado);margin:0 0 20px}
+section>p{max-width:850px;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:#fff;padding:30px;border:1px solid rgba(223,96,149,.16);border-radius:28px 28px 28px 8px;box-shadow:0 18px 45px rgba(61,23,111,.09)}
+.card h3{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--morado);margin:0 0 10px}
+.stats{background:var(--morado);color:#fff}
+.stat{text-align:center;padding:18px}
+.stat h2{font-family:'Playfair Display',serif;font-size:42px;margin:0;color:#f7a9c8}
+footer{background:#251035;color:#fff;text-align:center;padding:55px 8%}
+footer .logo{width:min(360px,76vw);margin:0 auto 20px;border-radius:24px}
+@media (max-width:600px){nav{min-height:170px}.hero{padding:75px 7% 85px}section{padding:65px 7%}.grid{grid-template-columns:1fr}.card{padding:25px}}
+</style>
+</head>
+<body>
+<nav>
+<img src="MDV LOGO.jpg" class="logo" alt="MDV Servicios Financieros y Contables">
+</nav>
+
+<div class="hero">
+<h1>Impulsamos el bienestar de tus finanzas personales</h1>
+<p>Soluciones contables y financieras diseñadas para personas físicas que buscan seguridad, claridad y crecimiento.</p>
+<a class="btn" href="#">Solicitar Asesoría</a>
+</div>
+
+<section>
+<h2>¿Quiénes Somos?</h2>
+<p>MDV es una firma especializada en asesoría financiera y contable orientada a brindar soluciones integrales para personas físicas.</p>
+</section>
+
+<section>
+<div class="grid">
+<div class="card"><h3>Misión</h3><p>Brindar acompañamiento financiero y contable de alta calidad que permita a nuestros clientes optimizar sus recursos.</p></div>
+<div class="card"><h3>Visión</h3><p>Ser una firma reconocida por su excelencia profesional, innovación y confianza.</p></div>
+<div class="card"><h3>Valores</h3><p>Integridad, transparencia, responsabilidad, profesionalismo, confidencialidad e innovación.</p></div>
+</div>
+</section>
+
+<section class="stats">
+<div class="grid">
+<div class="stat"><h2>500+</h2><p>Clientes</p></div>
+<div class="stat"><h2>98%</h2><p>Satisfacción</p></div>
+<div class="stat"><h2>100%</h2><p>Cumplimiento</p></div>
+<div class="stat"><h2>24/7</h2><p>Atención</p></div>
+</div>
+</section>
+
+<section>
+<h2>Proceso de Trabajo</h2>
+<div class="grid">
+<div class="card">1. Diagnóstico</div>
+<div class="card">2. Planeación</div>
+<div class="card">3. Implementación</div>
+<div class="card">4. Seguimiento</div>
+</div>
+</section>
+
+<section>
+<h2>Testimonios</h2>
+<div class="grid">
+<div class="card">"Excelente atención y acompañamiento profesional."</div>
+<div class="card">"MDV me ayudó a organizar mejor mis finanzas."</div>
+<div class="card">"Mejoré la salud de mis finanzas personales."</div>
+</div>
+</section>
+
+<footer>
+<img src="MDV LOGO.jpg" class="logo" alt="MDV Servicios Financieros y Contables">
+© 2026 MDV Servicios Financieros y Contables
+</footer>
+</body></html>
+<!-- This banner is automatically inserted by Netlify for private projects. -->
+<div
+  id="netlify-private-banner"
+  style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2147483647;
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    padding: 8px 16px;
+    background: #0c2a2a;
+    background-clip: padding-box;
+    border-bottom: 1px solid rgba(1, 72, 71, 0.75);
+    color: #95c9c6;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  "
+>
+  <span
+    style="
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      background: #014847;
+      border-radius: 4px;
+    "
+    ><svg
+      width="14"
+      height="14"
+      viewBox="0 0 14 14"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M4.09093 6.3711L4.1371 4.38759C4.1371 3.68304 4.48998 2.93326 4.97267 2.43516C5.45536 1.93707 6.27385 1.62813 6.95634 1.62842L7.09817 1.625C8.51696 1.62679 9.81311 2.632 9.8324 4.34718L9.85133 6.3612C10.0406 6.39276 10.2296 6.42748 10.4182 6.46536L10.4695 6.47537C10.7413 6.53042 10.9379 6.78306 10.9375 7.07699V11.2583C10.9378 11.5526 10.7407 11.8054 10.4684 11.8599L10.1187 11.93C9.09069 12.1364 8.04675 12.2403 7.00052 12.2403C5.95395 12.2404 4.90966 12.1365 3.88131 11.93L3.53159 11.8599C3.25931 11.8054 3.06223 11.5526 3.0625 11.2583V7.07699C3.06223 6.78271 3.25931 6.52995 3.53159 6.47537L3.58289 6.46536C3.75192 6.4314 3.92128 6.39998 4.09093 6.3711ZM5.53422 6.18723C6.54839 6.10106 7.56764 6.10443 8.58142 6.19736L8.54944 4.40584C8.5518 3.71413 7.89166 2.91809 7.08354 2.89256H6.98826C6.29341 2.88825 5.59664 3.58926 5.52237 4.40584L5.53422 6.18723Z"
+        fill="#8EFBF7"
+      /></svg
+  ></span>
+  <span
+    ><span style="color: #defffe; font-weight: 500"
+      >This project is private.</span
+    >
+    Only project members can view this site and its deploy previews.
+    <a
+      href="https://app.netlify.com/projects/be081046-5e38-4375-9823-a0e22c96251c"
+      target="_blank"
+      rel="noopener noreferrer"
+      style="
+        color: #defffe;
+        text-decoration: underline;
+        text-decoration-color: #02807d;
+        text-decoration-thickness: 1.5px;
+        text-underline-offset: 2px;
+        font-weight: 500;
+      "
+      >Go live or manage access</a
+    >
+    in Netlify.</span
+  >
+  <button
+    id="netlify-private-banner-dismiss"
+    type="button"
+    aria-label="Dismiss"
+    style="
+      margin-left: auto;
+      flex-shrink: 0;
+      background: none;
+      border: 0;
+      padding: 0 4px;
+      color: #95c9c6;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    "
+  >
+    &times;
+  </button>
+</div>
+<script>
+  (function () {
+    var k = "netlify-private-banner-dismissed:be081046-5e38-4375-9823-a0e22c96251c";
+    var b = document.getElementById("netlify-private-banner");
+    if (!b) {
+      return;
+    }
+    try {
+      if (localStorage.getItem(k)) {
+        b.remove();
+        return;
+      }
+    } catch (e) {}
+    var d = document.getElementById("netlify-private-banner-dismiss");
+    if (d) {
+      d.addEventListener("click", function () {
+        try {
+          localStorage.setItem(k, "1");
+        } catch (e) {}
+        b.remove();
+      });
+    }
+  })();
+</script>
